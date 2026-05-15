@@ -3,7 +3,6 @@
 __init__*.
 temp_auto_push.bat
 *.cpython-*
-.env
 media/*.gitignore
 temp_interactive_push.bat
 .idea
@@ -12,3 +11,6 @@ media
 .gitignore
 db.sqlite3
 staticfiles
+branch_structure.json
+config.bat
+node_modules
